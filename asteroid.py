@@ -9,12 +9,26 @@ from logger import log_event
 class Asteroid(CircleShape):
     def __init__(self, x: float, y: float, radius: float) -> None:
         super().__init__(x, y, radius)
+        self.rotation = 0.0
+        self.rotation_speed = random.uniform(-45, 45)
+        self.vertices = [
+            pygame.Vector2(
+                0,
+                -self.radius * random.uniform(0.78, 1.18),
+            ).rotate(index * 36)
+            for index in range(10)
+        ]
 
     def draw(self, screen: pygame.Surface) -> None:
-        pygame.draw.circle(screen, "white", self.position, self.radius, LINE_WIDTH)
+        points = [
+            self.position + vertex.rotate(self.rotation) for vertex in self.vertices
+        ]
+        pygame.draw.polygon(screen, "white", points, LINE_WIDTH)
 
     def update(self, dt: float) -> None:
         self.position += self.velocity * dt
+        self.rotation += self.rotation_speed * dt
+        self.wrap()
 
     def split(self) -> None:
         self.kill()

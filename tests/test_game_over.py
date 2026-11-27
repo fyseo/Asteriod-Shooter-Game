@@ -15,7 +15,6 @@ from asteroids.player import Player
 
 class GameOverTests(unittest.TestCase):
     def test_game_over_can_restart(self) -> None:
-        pygame.init()
         self.addCleanup(pygame.quit)
 
         event_batches = [
@@ -66,6 +65,7 @@ class GameOverTests(unittest.TestCase):
         ):
             asyncio.run(game.main())
 
+        self.assertIsNone(pygame.mixer.get_init())
         self.assertEqual(players[0].lives, 0)
         self.assertEqual(players[1].lives, 3)
         self.assertEqual(len(flips), 4)

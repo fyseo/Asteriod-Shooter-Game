@@ -1,4 +1,6 @@
 import pygame
+import pygame.sprite
+
 from asteroids.constants import SCREEN_HEIGHT, SCREEN_WIDTH
 
 

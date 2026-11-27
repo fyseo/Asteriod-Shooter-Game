@@ -2,6 +2,8 @@ import asyncio
 import random
 
 import pygame
+import pygame.sprite
+
 from asteroids.asteroid import Asteroid
 from asteroids.asteroidfield import AsteroidField
 from asteroids.background import create_background

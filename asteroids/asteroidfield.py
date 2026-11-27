@@ -2,6 +2,8 @@ import random
 from collections.abc import Callable
 
 import pygame
+import pygame.sprite
+
 from asteroids.asteroid import Asteroid
 from asteroids.constants import *
 

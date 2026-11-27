@@ -1,6 +1,6 @@
 # /// script
 # dependencies = [
-#     "pygame-ce>=2.5.3,<3",
+#     "pygame-ce",
 # ]
 # ///
 

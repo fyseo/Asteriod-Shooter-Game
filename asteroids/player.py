@@ -1,6 +1,6 @@
 import pygame
-from circleshape import CircleShape
-from constants import (
+from asteroids.circleshape import CircleShape
+from asteroids.constants import (
     LINE_WIDTH,
     PLAYER_ACCELERATION,
     PLAYER_BOMB_COUNT,
@@ -18,7 +18,7 @@ from constants import (
     PLAYER_STARTING_LIVES,
     PLAYER_TURN_SPEED,
 )
-from shot import Shot
+from asteroids.shot import Shot
 
 
 class Player(CircleShape):

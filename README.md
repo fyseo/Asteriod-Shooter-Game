@@ -38,6 +38,7 @@ may take a little while; click the game canvas when the loader finishes.
 
 Collect the occasional shield or speed power-up by flying into it. The current
 score, lives, weapon, bomb count, and active power-ups are shown on screen.
+When the game ends, press `Enter` or `R` to start a new round.
 
 ## Run locally
 
@@ -56,6 +57,14 @@ uvx pygbag .
 
 Then open [http://localhost:8000](http://localhost:8000) and click the canvas
 after the loader completes.
+
+## Project layout
+
+- `asteroids/` contains the game modules.
+- `main.py` is the desktop and browser entry point.
+- `tests/` contains automated game behavior checks.
+- `.github/workflows/pages.yml` builds and deploys the browser version.
+- `pyproject.toml` and `uv.lock` define the Python environment.
 
 ## Browser deployment
 

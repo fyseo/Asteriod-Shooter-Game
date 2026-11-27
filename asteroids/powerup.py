@@ -1,8 +1,8 @@
 import random
 
 import pygame
-from circleshape import CircleShape
-from constants import LINE_WIDTH, POWERUP_RADIUS, SCREEN_HEIGHT, SCREEN_WIDTH
+from asteroids.circleshape import CircleShape
+from asteroids.constants import LINE_WIDTH, POWERUP_RADIUS, SCREEN_HEIGHT, SCREEN_WIDTH
 
 
 class PowerUp(CircleShape):

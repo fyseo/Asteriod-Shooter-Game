@@ -1,6 +1,6 @@
 import pygame
-from circleshape import CircleShape
-from constants import LINE_WIDTH, SHOT_LIFETIME_SECONDS, SHOT_RADIUS
+from asteroids.circleshape import CircleShape
+from asteroids.constants import LINE_WIDTH, SHOT_LIFETIME_SECONDS, SHOT_RADIUS
 
 
 class Shot(CircleShape):

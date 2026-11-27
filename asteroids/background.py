@@ -1,7 +1,7 @@
 import random
 
 import pygame
-from constants import SCREEN_HEIGHT, SCREEN_WIDTH
+from asteroids.constants import SCREEN_HEIGHT, SCREEN_WIDTH
 
 
 def create_background() -> pygame.Surface:

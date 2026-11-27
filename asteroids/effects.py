@@ -1,7 +1,7 @@
 import random
 
 import pygame
-from constants import EXPLOSION_DURATION_SECONDS
+from asteroids.constants import EXPLOSION_DURATION_SECONDS
 
 
 class Explosion(pygame.sprite.Sprite):
